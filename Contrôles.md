@@ -1,0 +1,1 @@
+Non fonctionnable sur téléphone et tablette **(pour l’instant)**
