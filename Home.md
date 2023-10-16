@@ -1,1 +1,1 @@
-Welcome to the pendugame wiki!
+Bienvenue sur le pendugame wiki!
