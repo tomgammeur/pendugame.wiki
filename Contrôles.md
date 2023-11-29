@@ -1,1 +1,1 @@
-Non fonctionnable sur téléphone et tablette **(pour l’instant)**
+Fonctionnable sur PC, téléphone et tablette **(pour l’instant)**
